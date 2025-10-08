@@ -4,6 +4,18 @@
 
 This project provides a complete pipeline for analyzing student grades from a raw CSV file. It handles various data quality issues, applies complex grading policies such as late penalties and extra credit, calculates final curved grades, and generates comprehensive reports and visualizations.
 
+## OBJECTIVES
+
+ 1. Automate grade calculation for multiple students.
+ 2. Reduce manual errors in result processing.
+ 3. Provide clear and structured output of total marks, percentage, and grade.
+
+ ## TECHNOLOGIES USED
+
+ 1. Python
+ 2. Pandas (for data handling)
+ 3. Streamlit (for dashboard interface)
+
 ## Methodology
 
 The analysis follows these steps:
@@ -15,33 +27,3 @@ The analysis follows these steps:
 6.  **Final Calculation**: Calculates a final percentage based on the best homework and the midterm.
 7.  **Grade Curving**: Applies a curve by shifting all grades up so the top-scoring student receives 100%.
 8.  **Reporting**: Generates a detailed final grade report, a class statistics summary, and a grade distribution plot.
-
-## Project Structure
-
-SmartStudentGradeSystem/
-├── data/
-│   ├── raw_grades.csv                 # Input dataset
-│   ├── cleaned_grades.csv             # Processed data
-│   └── sample_output.xlsx             # Example report
-│
-├── src/
-│   ├── data_preprocessing.py          # Data cleaning & validation
-│   ├── grade_adjustment.py            # Late penalties, extra credit, curve logic
-│   ├── model_training.py              # ML model (regression/classification)
-│   ├── visualization.py               # Charts & plots
-│   ├── report_generator.py            # PDF/Excel report generation
-│   └── utils.py                       # Helper functions
-│
-├── models/
-│   └── final_grade_model.pkl          # Trained ML model
-│
-│
-├── app/
-│   └── streamlit_app.py               # Interactive dashboard
-│
-├── reports/
-│   └── student_grade_report.pdf       # Final report output
-│
-├── requirements.txt                   # Python dependencies
-├── README.md                          # Project documentation
-└── .gitignore                         # Git ignore file
