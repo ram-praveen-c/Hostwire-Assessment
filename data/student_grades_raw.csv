@@ -1,0 +1,36 @@
+student_id,assignment,score,max_score,date_submitted,due_date,submission_type,notes
+S001,Homework1,85,100,2024-03-01,2024-03-01,ontime,
+S001,Homework2,90,100,2024-03-08,2024-03-08,ontime,
+S001,Midterm,88,100,2024-03-15,2024-03-15,ontime,
+S001,ExtraCredit1,10,10,2024-03-20,2024-03-20,ontime,
+S002,Homework1,75,100,2024-03-02,2024-03-01,late,1 day late
+S002,Homework2,95,100,2024-03-08,2024-03-08,ontime,
+S002,Midterm,0,100,,,absent,Makeup scheduled
+S002,Midterm_Makeup,82,100,2024-03-20,2024-03-20,makeup,
+S003,Homework1,100,100,2024-03-01,2024-03-01,ontime,
+S003,Homework2,100,100,2024-03-08,2024-03-08,ontime,
+S003,Midterm,95,100,2024-03-15,2024-03-15,ontime,
+S003,ExtraCredit1,10,10,2024-03-20,2024-03-20,ontime,
+S003,ExtraCredit2,15,10,2024-03-25,2024-03-25,ontime,Over limit
+S004,Homework1,60,100,2024-03-05,2024-03-01,late,4 days late
+S004,Homework2,,100,,,missing,
+S004,Midterm,70,100,2024-03-15,2024-03-15,ontime,
+S005,Homework1,80,100,2024-03-01,2024-03-01,ontime,
+S005,Homework2,85,100,2024-03-08,2024-03-08,ontime,
+S005,Midterm,92,100,2024-03-15,2024-03-15,ontime,Special accommodation
+S006,Homework1,55,100,2024-03-01,2024-03-01,ontime,
+S006,Homework2,88,100,2024-03-08,2024-03-08,ontime,
+S006,Midterm,78,100,2024-03-15,2024-03-15,ontime,
+S007,Homework1,90,100,2024-03-01,2024-03-01,ontime,
+S007,Homework2,45,100,2024-03-10,2024-03-08,late,2 days late
+S007,Midterm,85,100,2024-03-15,2024-03-15,ontime,
+S008,Homework1,100,100,2024-03-01,2024-03-01,ontime,
+S008,Homework1,100,100,2024-03-01,2024-03-01,ontime,Duplicate submission
+S008,Homework2,92,100,2024-03-08,2024-03-08,ontime,
+S008,Midterm,89,100,2024-03-15,2024-03-15,ontime,
+S009,Homework1,70,100,2024-03-01,2024-03-01,ontime,
+S009,Homework2,75,100,2024-03-08,2024-03-08,ontime,
+S009,Midterm,,100,2024-03-15,2024-03-15,ontime,Grade pending
+S010,Homework1,0,100,,,missing,
+S010,Homework2,0,100,,,missing,
+S010,Midterm,50,100,2024-03-15,2024-03-15,ontime,
