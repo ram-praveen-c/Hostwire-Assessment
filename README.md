@@ -17,3 +17,31 @@ The analysis follows these steps:
 8.  **Reporting**: Generates a detailed final grade report, a class statistics summary, and a grade distribution plot.
 
 ## Project Structure
+
+SmartStudentGradeSystem/
+├── data/
+│   ├── raw_grades.csv                 # Input dataset
+│   ├── cleaned_grades.csv             # Processed data
+│   └── sample_output.xlsx             # Example report
+│
+├── src/
+│   ├── data_preprocessing.py          # Data cleaning & validation
+│   ├── grade_adjustment.py            # Late penalties, extra credit, curve logic
+│   ├── model_training.py              # ML model (regression/classification)
+│   ├── visualization.py               # Charts & plots
+│   ├── report_generator.py            # PDF/Excel report generation
+│   └── utils.py                       # Helper functions
+│
+├── models/
+│   └── final_grade_model.pkl          # Trained ML model
+│
+│
+├── app/
+│   └── streamlit_app.py               # Interactive dashboard
+│
+├── reports/
+│   └── student_grade_report.pdf       # Final report output
+│
+├── requirements.txt                   # Python dependencies
+├── README.md                          # Project documentation
+└── .gitignore                         # Git ignore file
